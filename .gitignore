@@ -1,0 +1,9 @@
+# Arquivos-fonte em alta resolução — não publicar (>100 MB, GitHub rejeita)
+originals/
+
+# Capturas de tela e imagens soltas na raiz
+image.png
+image copy.png
+*.jpeg
+
+node_modules/
