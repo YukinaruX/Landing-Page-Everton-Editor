@@ -2,7 +2,7 @@
 
 Landing page de portfólio de **edição de vídeo e motion design**. Site estático, sem frameworks e sem build — HTML, CSS e JavaScript puros.
 
-> 🔗 **Ao vivo:** _(link do Vercel em breve)_
+> 🔗 **Ao vivo:** _(https://landing-page-everton-editor-6nvp.vercel.app/)_
 
 ## Estrutura
 
