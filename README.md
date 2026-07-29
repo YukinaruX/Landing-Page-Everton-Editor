@@ -46,6 +46,6 @@ O deploy publica apenas a pasta `site/`. No painel do Vercel, configure **Root D
 
 ## Contato
 
-- Instagram: [@l3iks](https://www.instagram.com/l3iks/)
+- Instagram: [@everton_dbl](https://www.instagram.com/everton_dbl/)
 - E-mail: evertonsousa00seven@gmail.com
 - WhatsApp: [wa.me/5521995141682](https://wa.me/5521995141682)
